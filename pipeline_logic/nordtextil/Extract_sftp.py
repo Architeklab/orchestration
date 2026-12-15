@@ -5,8 +5,12 @@ from datetime import datetime, timezone
 import boto3
 import paramiko
 
-from orchestration.pipeline_logic.nordtextil.config import (AWS_REGION, S3_BUCKET, S3_PARTITION_KEY,
-                                   S3_RAW_SFTP_PREFIX, SFTP, configure_logging)
+from orchestration.pipeline_logic.nordtextil.config import (AWS_REGION,
+                                                            S3_BUCKET,
+                                                            S3_PARTITION_KEY,
+                                                            S3_RAW_SFTP_PREFIX,
+                                                            SFTP,
+                                                            configure_logging)
 from pipeline_logic.nordtextil.extract_google_sheet import get_ssm_parameter
 
 logger = logging.getLogger(__name__)
